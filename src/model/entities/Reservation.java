@@ -5,6 +5,7 @@ import java.util.Date;
 import java.util.concurrent.TimeUnit;
 
 public class Reservation {
+	//aula
 
 	private Integer roomNumber;
 	private Date checkIn;
